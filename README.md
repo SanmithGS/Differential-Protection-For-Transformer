@@ -37,7 +37,8 @@ This project implements a **transformer differential protection scheme** using *
 
 ##  Author
 **Sanmith G S**  
-M.Tech – Smart Electric Grid | NIT Warangal  
+- M.Tech – Smart Electric Grid , NIT Warangal
+- B.E - Electrical Electronics , BMS College Of Engineering
 
 ---
 
